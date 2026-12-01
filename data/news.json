@@ -1,34 +1,15 @@
 {
-  "reviewed": "2026-11-23",
+  "reviewed": "2026-11-30",
   "window": {
-    "en": "Oct 24 – Nov 23, 2026",
-    "es": "24 oct. – 23 nov. de 2026"
+    "en": "Oct 31 – Nov 30, 2026",
+    "es": "31 oct. – 30 nov. de 2026"
   },
   "supporters": [
     {
-      "url": "https://ctmirror.org/2026/11/20/federal-judge-blocks-ct-law-that-sought-to-regulate-ice-agents/",
+      "url": "https://www.ajc.com/news/2026/11/appeals-court-grants-trump-request-to-halt-order-restoring-venezuelan-tps/",
       "outlet": {
-        "en": "CT Mirror",
-        "es": "CT Mirror"
-      },
-      "date_label": {
-        "en": "Nov 20, 2026",
-        "es": "20 nov. 2026"
-      },
-      "headline": {
-        "en": "Federal judge blocks CT law that sought to regulate ICE agents",
-        "es": "Juez federal bloquea ley de Connecticut que buscaba regular a los agentes de ICE"
-      },
-      "summary": {
-        "en": "U.S. District Judge Vernon Oliver blocked parts of a 2026 Connecticut law that would have let the state's Inspector General investigate and prosecute federal agents and made it a misdemeanor for officers to wear masks, finding they likely violate the Supremacy Clause. The ruling is preliminary, and the attorney general's office is weighing next steps.",
-        "es": "El juez federal Vernon Oliver bloqueó partes de una ley de Connecticut de 2026 que habría permitido al Inspector General del estado investigar y procesar a agentes federales y que convertía en delito menor que los agentes usaran máscaras, al concluir que probablemente violan la Cláusula de Supremacía. El fallo es preliminar y la oficina del fiscal general evalúa los próximos pasos."
-      }
-    },
-    {
-      "url": "https://www.wsls.com/news/politics/2026/11/19/appeals-court-grants-trump-request-to-halt-order-restoring-venezuelan-tps/",
-      "outlet": {
-        "en": "AP via WSLS",
-        "es": "AP vía WSLS"
+        "en": "AP via AJC",
+        "es": "AP vía AJC"
       },
       "date_label": {
         "en": "Nov 19, 2026",
@@ -44,100 +25,119 @@
       }
     },
     {
-      "url": "https://www.yahoo.com/news/politics/articles/trump-border-crackdown-drives-encounters-150049150.html",
+      "url": "https://voz.us/en/society/261116/1000623/dhs-reports-lowest-number-of-immigration-encounters-for-the-start-of-a-fiscal-year-in-octo.html",
       "outlet": {
-        "en": "Fox News (via Yahoo News)",
-        "es": "Fox News (vía Yahoo News)"
+        "en": "VOZ",
+        "es": "VOZ"
       },
       "date_label": {
         "en": "Nov 16, 2026",
         "es": "16 nov. 2026"
       },
       "headline": {
-        "en": "Trump border crackdown drives encounters to record October low as zero-release streak hits 18 months, DHS says",
-        "es": "La ofensiva fronteriza de Trump lleva los encuentros a un mínimo récord para octubre y suma 18 meses sin liberaciones, según el DHS"
+        "en": "DHS reports lowest number of immigration encounters for the start of a fiscal year in October",
+        "es": "El DHS reporta el menor número de encuentros migratorios para el inicio de un año fiscal en octubre"
       },
       "summary": {
-        "en": "DHS and CBP figures show 8,288 Border Patrol apprehensions at the southwest border in October and 27,890 CBP encounters nationwide, the lowest October on record. The figures come from the administration and were not independently verified in the article.",
-        "es": "Cifras del DHS y la CBP muestran 8,288 detenciones de la Patrulla Fronteriza en la frontera suroeste en octubre y 27,890 encuentros de la CBP a nivel nacional, el octubre más bajo registrado. Las cifras provienen del gobierno y el artículo no las verificó de forma independiente."
+        "en": "DHS and CBP reported 27,890 encounters nationwide and 8,288 Border Patrol apprehensions at the southwest border in October, both down 7% from September, and said no migrants were released at the border for an 18th straight month. The figures come from the administration.",
+        "es": "El DHS y la CBP reportaron 27,890 encuentros a nivel nacional y 8,288 detenciones de la Patrulla Fronteriza en la frontera suroeste en octubre, ambas cifras 7% menores que en septiembre, y dijeron que no se liberó a ningún migrante en la frontera por 18.º mes consecutivo. Las cifras provienen del gobierno."
       }
     },
     {
-      "url": "https://gazette.com/2026/11/16/us-supreme-court-to-weigh-asylum-restrictions-at-southern-border/",
+      "url": "https://www.thestar.com.my/news/world/2026/11/14/supreme-court-will-weigh-trump039s-asylum-restrictions-at-us-mexico-border",
       "outlet": {
-        "en": "Reuters (via The Gazette)",
-        "es": "Reuters (vía The Gazette)"
+        "en": "Reuters (via The Star)",
+        "es": "Reuters (vía The Star)"
       },
       "date_label": {
-        "en": "Nov 16, 2026",
-        "es": "16 nov. 2026"
+        "en": "Nov 13, 2026",
+        "es": "13 nov. 2026"
       },
       "headline": {
-        "en": "US Supreme Court to weigh asylum restrictions at southern border",
-        "es": "La Corte Suprema de EE. UU. evaluará las restricciones al asilo en la frontera sur"
+        "en": "Supreme Court will weigh Trump's asylum restrictions at US-Mexico border",
+        "es": "La Corte Suprema evaluará las restricciones de Trump al asilo en la frontera entre EE. UU. y México"
       },
       "summary": {
-        "en": "The Supreme Court agreed to hear the administration's appeal of rulings that found it exceeded its authority by barring people who cross illegally from seeking asylum. The restrictions, which the administration credits with lowering crossings, remain in effect, and a decision is expected by the end of June.",
-        "es": "La Corte Suprema aceptó escuchar la apelación del gobierno contra fallos que concluyeron que se excedió en su autoridad al impedir que quienes cruzan sin autorización soliciten asilo. Las restricciones, a las que el gobierno atribuye la baja en los cruces, siguen vigentes, y se espera una decisión antes de fines de junio."
+        "en": "The Supreme Court agreed to hear the administration's appeal of rulings that found it exceeded its authority by restricting asylum at the southern border, with a decision expected by the end of June. Separately, the justices will hear arguments on Dec. 9 over deportations to third countries.",
+        "es": "La Corte Suprema aceptó escuchar la apelación del gobierno contra fallos que concluyeron que se excedió en su autoridad al restringir el asilo en la frontera sur, y se espera una decisión antes de fines de junio. Por separado, los jueces escucharán argumentos el 9 de diciembre sobre deportaciones a terceros países."
       }
     },
     {
-      "url": "https://abcnews.com/Politics/wireStory/ice-reports-record-high-immigration-arrests-deportations-trumps-138083036",
+      "url": "https://www.ajc.com/news/2026/11/ice-reports-record-high-immigration-arrests-and-deportations-since-trumps-return-to-white-house/",
       "outlet": {
-        "en": "AP via ABC News",
-        "es": "AP vía ABC News"
+        "en": "AP via AJC",
+        "es": "AP vía AJC"
       },
       "date_label": {
         "en": "Nov 12, 2026",
         "es": "12 nov. 2026"
       },
       "headline": {
-        "en": "ICE reports record immigration arrests, deportations since Trump White House return",
+        "en": "ICE reports record-high immigration arrests and deportations since Trump's return to White House",
         "es": "ICE reporta cifras récord de arrestos y deportaciones desde el regreso de Trump a la Casa Blanca"
       },
       "summary": {
-        "en": "ICE says it deported 483,200 people in fiscal 2026, up 9% from the year before, and made 474,850 arrests, both agency records. The release did not say how many had criminal histories.",
-        "es": "ICE dice que deportó a 483,200 personas en el año fiscal 2026, 9% más que el año anterior, y realizó 474,850 arrestos, ambos récords de la agencia. El comunicado no indicó cuántos tenían antecedentes penales."
+        "en": "DHS says ICE deported 483,200 people in fiscal 2026, up 9% from the previous record, and arrested nearly 475,000 people over 12 months. AP noted the release gave few details, and an independent analysis found about a quarter of July deportees had criminal convictions.",
+        "es": "El DHS dice que ICE deportó a 483,200 personas en el año fiscal 2026, 9% más que el récord anterior, y arrestó a casi 475,000 personas en 12 meses. AP señaló que el comunicado dio pocos detalles, y un análisis independiente encontró que cerca de una cuarta parte de los deportados en julio tenía condenas penales."
+      }
+    },
+    {
+      "url": "https://www.cbsnews.com/news/ice-crackdown-stephen-miller-illegal-immigration/",
+      "outlet": {
+        "en": "CBS News",
+        "es": "CBS News"
+      },
+      "date_label": {
+        "en": "Nov 8, 2026",
+        "es": "8 nov. 2026"
+      },
+      "headline": {
+        "en": "ICE unlikely to scale back crackdown, sources say, citing Stephen Miller's promotion",
+        "es": "Es poco probable que ICE reduzca su ofensiva, según fuentes, que citan el ascenso de Stephen Miller"
+      },
+      "summary": {
+        "en": "U.S. officials told CBS News that ICE has been told to aim for about 2,700 arrests a day, up from 2,000 before the midterms, after Stephen Miller became White House chief of staff. DHS and the White House said enforcement will not slow down; Democrats take control of Congress in January and may seek oversight and funding limits.",
+        "es": "Funcionarios estadounidenses dijeron a CBS News que se le indicó a ICE apuntar a unos 2,700 arrestos diarios, frente a 2,000 antes de las elecciones de medio término, después de que Stephen Miller se convirtiera en jefe de gabinete de la Casa Blanca. El DHS y la Casa Blanca dijeron que la aplicación de la ley no disminuirá; los demócratas asumen el control del Congreso en enero y podrían buscar supervisión y límites de financiamiento."
       }
     }
   ],
   "critics": [
     {
-      "url": "https://www.kuow.org/immigration/2026-11-21/outraged-port-officials-react-after-ice-arrests-family-at-sea-tac-airport",
+      "url": "https://www.kpbs.org/news/border-immigration/2026/11/25/san-diego-judge-temporarily-blocks-ice-from-redetaining-people-at-check-ins",
       "outlet": {
-        "en": "KUOW (NPR Seattle)",
-        "es": "KUOW (NPR Seattle)"
+        "en": "KPBS (NPR San Diego)",
+        "es": "KPBS (NPR San Diego)"
       },
       "date_label": {
-        "en": "Nov 21, 2026",
-        "es": "21 nov. 2026"
+        "en": "Nov 25, 2026",
+        "es": "25 nov. 2026"
       },
       "headline": {
-        "en": "‘Outraged.’ Officials react after ICE reportedly arrests family at Sea-Tac Airport",
-        "es": "‘Indignado’. Funcionarios reaccionan tras el arresto de una familia por parte de ICE en el aeropuerto Sea-Tac"
+        "en": "San Diego judge temporarily blocks ICE from redetaining people at check-ins",
+        "es": "Juez de San Diego bloquea temporalmente que ICE vuelva a detener a personas en sus citas de control"
       },
       "summary": {
-        "en": "Immigration agents arrested travelers in an Alaska Airlines jetway at Seattle-Tacoma airport; Gov. Bob Ferguson and the Port of Seattle condemned the operation, and the airline said it did not take part. DHS says it arrested a visa overstayer and that a passenger who threw coffee at officers will be charged.",
-        "es": "Agentes de inmigración arrestaron a viajeros en la pasarela de un vuelo de Alaska Airlines en el aeropuerto de Seattle-Tacoma; el gobernador Bob Ferguson y el Puerto de Seattle condenaron el operativo, y la aerolínea dijo que no participó. El DHS dice que arrestó a una persona que se quedó más tiempo del permitido por su visa y que se presentarán cargos contra una pasajera que lanzó café a los agentes."
+        "en": "Federal Judge Dana Sabraw ruled that ICE must find, case by case, a significant change in circumstances before re-detaining people who are not a flight risk when they report for check-ins. The class-action order covers only San Diego and Imperial counties.",
+        "es": "El juez federal Dana Sabraw dictaminó que ICE debe determinar, caso por caso, que hubo un cambio significativo de circunstancias antes de volver a detener a personas que no presentan riesgo de fuga cuando se presentan a sus citas de control. La orden de demanda colectiva solo cubre los condados de San Diego e Imperial."
       }
     },
     {
-      "url": "https://www.texastribune.org/2026/11/20/texas-man-deportation-federal-lawsuit-dismissal-sought/",
+      "url": "https://abcnews.com/Politics/judge-blocks-latest-trump-effort-restrict-birthright-citizenship/story?id=138451919",
       "outlet": {
-        "en": "The Texas Tribune",
-        "es": "The Texas Tribune"
+        "en": "ABC News",
+        "es": "ABC News"
       },
       "date_label": {
-        "en": "Nov 20, 2026",
-        "es": "20 nov. 2026"
+        "en": "Nov 25, 2026",
+        "es": "25 nov. 2026"
       },
       "headline": {
-        "en": "Feds admit in court filing that Austin man who was deported held dual citizenship",
-        "es": "El gobierno federal admite en un documento judicial que un hombre de Austin deportado tenía doble ciudadanía"
+        "en": "Judge blocks latest Trump effort to restrict birthright citizenship",
+        "es": "Juez bloquea el más reciente intento de Trump de restringir la ciudadanía por nacimiento"
       },
       "summary": {
-        "en": "In a lawsuit over a Texas traffic stop, federal prosecutors acknowledged that Brian José Morales García, a Denver-born man who was deported, is a U.S. and Mexican citizen, while asking the judge to dismiss the case on immunity grounds. The judge has not ruled.",
-        "es": "En una demanda por una parada de tráfico en Texas, los fiscales federales reconocieron que Brian José Morales García, un hombre nacido en Denver que fue deportado, es ciudadano de EE. UU. y de México, a la vez que pidieron al juez desestimar el caso alegando inmunidad. El juez no ha decidido."
+        "en": "Judge Christopher Cooper in Washington blocked an August 2026 executive order that sought to deny citizenship to some U.S.-born children, including children of certain foreign-government workers and those born through commercial surrogacy, and certified a class of affected children. The White House criticized the ruling.",
+        "es": "El juez Christopher Cooper, en Washington, bloqueó una orden ejecutiva de agosto de 2026 que buscaba negar la ciudadanía a algunos niños nacidos en EE. UU., incluidos hijos de ciertos empleados de gobiernos extranjeros y los nacidos mediante gestación subrogada comercial, y certificó una clase de niños afectados. La Casa Blanca criticó el fallo."
       }
     },
     {
@@ -155,27 +155,8 @@
         "es": "Agentes del sheriff en Georgia ayudaron discretamente a ICE. Ahora un oficial enfrenta una investigación penal."
       },
       "summary": {
-        "en": "An AJC review found traffic stops in Habersham and Camden counties led to about 17 immigration arrests this year outside the formal 287(g) program, and the GBI opened a criminal investigation into a Camden stop where a passenger was tased. The sheriffs' offices say deputies requested federal help under existing working relationships.",
-        "es": "Una revisión del AJC encontró que paradas de tráfico en los condados de Habersham y Camden resultaron en unos 17 arrestos migratorios este año fuera del programa formal 287(g), y la GBI abrió una investigación penal sobre una parada en Camden en la que un pasajero recibió una descarga de táser. Las oficinas del sheriff dicen que los agentes pidieron ayuda federal dentro de relaciones de trabajo existentes."
-      }
-    },
-    {
-      "url": "https://coloradonewsline.com/2026/11/19/judge-colorado-ice-in-contempt/",
-      "outlet": {
-        "en": "Colorado Newsline",
-        "es": "Colorado Newsline"
-      },
-      "date_label": {
-        "en": "Nov 19, 2026",
-        "es": "19 nov. 2026"
-      },
-      "headline": {
-        "en": "Federal judge in Colorado holds ICE officials in contempt over 're-detention' policy",
-        "es": "Jueza federal en Colorado declara en desacato a funcionarios de ICE por su política de 'nueva detención'"
-      },
-      "summary": {
-        "en": "Judge Charlotte Sweeney held senior ICE officials in contempt for a policy of re-arresting people moments after courts ordered them released, a practice known in at least 18 cases. She imposed no sanctions because ICE testified the practice has stopped.",
-        "es": "La jueza Charlotte Sweeney declaró en desacato a altos funcionarios de ICE por una política de volver a arrestar a personas momentos después de que los tribunales ordenaran su liberación, práctica conocida en al menos 18 casos. No impuso sanciones porque ICE testificó que la práctica ya cesó."
+        "en": "An AJC review found traffic stops in Habersham and Camden counties led to about 17 immigration arrests this year outside the formal 287(g) program, and the GBI opened a use-of-force investigation after a stop where a passenger was tased. About 90 Georgia agencies take part in 287(g).",
+        "es": "Una revisión del AJC encontró que paradas de tráfico en los condados de Habersham y Camden resultaron en unos 17 arrestos migratorios este año fuera del programa formal 287(g), y la GBI abrió una investigación por uso de la fuerza tras una parada en la que un pasajero recibió una descarga de táser. Unas 90 agencias de Georgia participan en el 287(g)."
       }
     },
     {
@@ -193,23 +174,31 @@
         "es": "Senador presenta proyecto de ley para obligar a divulgar más información sobre muertes bajo custodia de ICE"
       },
       "summary": {
-        "en": "Sen. Andy Kim proposed requiring ICE to report detainee deaths within 30 days instead of 90 and to disclose deaths during arrests and traffic stops. ICE has reported 29 detention deaths in 2026; the administration says deaths track the larger detained population.",
-        "es": "El senador Andy Kim propuso exigir que ICE informe las muertes de detenidos en 30 días en lugar de 90 y que divulgue las muertes ocurridas durante arrestos y paradas de tráfico. ICE ha informado 29 muertes en detención en 2026; el gobierno dice que las muertes corresponden al aumento de la población detenida."
+        "en": "Sen. Andy Kim proposed requiring ICE to report detainee deaths within 30 days instead of 90. ICE has reported 29 detention deaths in 2026, second only to 33 in 2025, including three at Delaney Hall in New Jersey in under eight months.",
+        "es": "El senador Andy Kim propuso exigir que ICE informe las muertes de detenidos en 30 días en lugar de 90. ICE ha informado 29 muertes en detención en 2026, solo por debajo de las 33 de 2025, incluidas tres en Delaney Hall, en Nueva Jersey, en menos de ocho meses."
+      }
+    },
+    {
+      "url": "https://mprnews.org/story/2026/11/18/colorado-judge-finds-ice-in-contempt-for-instant-rearrests-borrowed-from-minnesota-agents",
+      "outlet": {
+        "en": "MPR News",
+        "es": "MPR News"
+      },
+      "date_label": {
+        "en": "Nov 18, 2026",
+        "es": "18 nov. 2026"
+      },
+      "headline": {
+        "en": "Colorado judge finds ICE in contempt for instant re-arrests borrowed from Minnesota agents",
+        "es": "Jueza de Colorado declara en desacato a ICE por arrestos inmediatos copiados de agentes de Minnesota"
+      },
+      "summary": {
+        "en": "Judge Charlotte Sweeney held ICE officials in contempt for re-arresting people moments after courts ordered them released; ICE re-arrested at least 18 people between Oct. 27 and Nov. 4. She imposed no further penalty because ICE testified the practice has stopped.",
+        "es": "La jueza Charlotte Sweeney declaró en desacato a funcionarios de ICE por volver a arrestar a personas momentos después de que los tribunales ordenaran su liberación; ICE volvió a arrestar al menos a 18 personas entre el 27 de octubre y el 4 de noviembre. No impuso otra sanción porque ICE testificó que la práctica ya cesó."
       }
     }
   ],
   "also": [
-    {
-      "url": "https://www.kuow.org/npr-news/2026-10-28/partnerships-between-ice-and-local-police-surge-report-finds",
-      "text": {
-        "en": "a FWD.us analysis found ICE deputized more than 29,000 state and local officers under 287(g) between January 2025 and October 2026, with Florida and Texas accounting for about half of 287(g) immigration arrests",
-        "es": "un análisis de FWD.us encontró que ICE delegó funciones a más de 29,000 agentes estatales y locales bajo el programa 287(g) entre enero de 2025 y octubre de 2026, y que Florida y Texas sumaron cerca de la mitad de los arrestos migratorios del 287(g)"
-      },
-      "link": {
-        "en": "NPR via KUOW, Oct 28",
-        "es": "NPR vía KUOW, 28 oct."
-      }
-    },
     {
       "url": "https://www.scotusblog.com/2026/11/supreme-court-agrees-to-hear-case-on-trump-administrations-suspension-of-asylum/",
       "text": {
@@ -219,6 +208,17 @@
       "link": {
         "en": "SCOTUSblog, Nov 13",
         "es": "SCOTUSblog, 13 nov."
+      }
+    },
+    {
+      "url": "https://katu.com/news/nation-world/sec-mullin-open-to-permanent-legal-status-for-those-under-daca-but-no-amnesty-report-60-minutes-donald-trump",
+      "text": {
+        "en": "DHS Secretary Markwayne Mullin said he is open to a deal in Congress giving DACA recipients permanent legal status but rejected broader amnesty; no bill exists yet",
+        "es": "el secretario del DHS, Markwayne Mullin, dijo estar abierto a un acuerdo en el Congreso que dé estatus legal permanente a los beneficiarios de DACA, pero rechazó una amnistía más amplia; aún no existe un proyecto de ley"
+      },
+      "link": {
+        "en": "The National News Desk via KATU, Nov 9",
+        "es": "The National News Desk vía KATU, 9 nov."
       }
     }
   ]
