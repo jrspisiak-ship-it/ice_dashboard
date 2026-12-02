@@ -3,14 +3,16 @@
   "name": "Pennsylvania",
   "name_es": "Pensilvania",
   "summary": {
-    "en": "Pennsylvania hosts Moshannon Valley Processing Center in Clearfield County, the largest immigration detention facility in the Northeast (1,876 beds, 1,417 held in May 2026), and ICE has announced a 7,500-bed center in Tremont plus a processing warehouse in Hamburg. The state has one of the fastest-growing 287(g) footprints in the country (over 130 agencies by September 2026, mostly task-force model), while Philadelphia codified its sanctuary status with an 'ICE Out' package in April 2026. ICE arrests in the state more than quadrupled to 8,796 between January 20, 2025 and March 11, 2026.",
-    "es": "Pensilvania alberga el Moshannon Valley Processing Center en el condado de Clearfield, el centro de detención migratoria más grande del noreste (1,876 camas, 1,417 retenidos en mayo de 2026), e ICE ha anunciado un centro de 7,500 camas en Tremont más una bodega de procesamiento en Hamburg. El estado tiene una de las expansiones de 287(g) más rápidas del país (más de 130 agencias en septiembre de 2026, en su mayoría modelo de fuerza de tarea), mientras que Filadelfia codificó su estatus de santuario con el paquete 'ICE Out' en abril de 2026. Los arrestos de ICE en el estado se cuadruplicaron con creces a 8,796 entre el 20 de enero de 2025 y el 11 de marzo de 2026."
+    "en": "Pennsylvania hosts Moshannon Valley Processing Center in Clearfield County, the largest immigration detention facility in the Northeast (1,876 beds, 1,417 held in May 2026), while plans for a 7,500-bed center in Tremont and a processing warehouse in Berks County were dropped in June 2026 and both warehouses are for sale. The state has one of the fastest-growing 287(g) footprints in the country (146 agencies by November 2026, all but three task-force model), while Philadelphia codified its sanctuary status with an 'ICE Out' package in April 2026. ICE arrests in the state more than quadrupled to 8,796 between January 20, 2025 and March 11, 2026.",
+    "es": "Pensilvania alberga el Moshannon Valley Processing Center en el condado de Clearfield, el centro de detención migratoria más grande del noreste (1,876 camas, 1,417 retenidos en mayo de 2026), mientras que los planes de un centro de 7,500 camas en Tremont y una bodega de procesamiento en el condado de Berks se abandonaron en junio de 2026 y ambas bodegas están a la venta. El estado tiene una de las expansiones de 287(g) más rápidas del país (146 agencias en noviembre de 2026, todas salvo tres del modelo de fuerza de tarea), mientras que Filadelfia codificó su estatus de santuario con el paquete 'ICE Out' en abril de 2026. Los arrestos de ICE en el estado se cuadruplicaron con creces a 8,796 entre el 20 de enero de 2025 y el 11 de marzo de 2026."
   },
   "summary_sources": [
     "https://www.inquirer.com/news/nation-world/moshannon-valley-detention-center-ice-trump-deportation-contract-20260923.html",
     "https://www.spotlightpa.org/berks/2026/03/pennsylvania-ice-detention-centers-berks-county-immigration-federal-government/",
     "https://www.inquirer.com/opinion/pennsylvania-immigration-arrests-287g-local-police-collaboration-20260910.html",
-    "https://whyy.org/articles/new-jersey-pennsylvania-delaware-immigration-arrests-trump-administration-ice/"
+    "https://whyy.org/articles/new-jersey-pennsylvania-delaware-immigration-arrests-trump-administration-ice/",
+    "https://www.newsfromthestates.com/node/430983",
+    "https://www.inquirer.com/news/ice-arrests-pennsylvania-police-287g--20261105.html"
   ],
   "stats": [
     {
@@ -150,13 +152,17 @@
       "url": "https://hiaspa.org/clinton-county-correctional-facility/"
     },
     {
-      "name": "Planned: Tremont (7,500 beds) and Hamburg processing warehouse",
+      "name": "Dropped: Tremont (7,500 beds) and Berks County (Upper Bern Twp.) warehouses",
       "city": "Schuylkill / Berks counties",
-      "operator": "DHS (planned)",
+      "operator": "DHS (plans dropped June 2026)",
       "size": "~9,000 combined (announced 2026)",
       "phone": null,
-      "note_2026": null,
-      "url": "https://www.spotlightpa.org/berks/2026/03/pennsylvania-ice-detention-centers-berks-county-immigration-federal-government/"
+      "note_2026": {
+        "en": "DHS dropped the detention plans in June 2026; ICE is marketing both warehouses for sale (Oct 2026)",
+        "es": "El DHS abandonó los planes de detención en junio de 2026; ICE ofrece ambas bodegas a la venta (oct. 2026)"
+      },
+      "url": "https://www.spotlightpa.org/berks/2026/03/pennsylvania-ice-detention-centers-berks-county-immigration-federal-government/",
+      "note_url": "https://www.newsfromthestates.com/node/430983"
     }
   ],
   "courts": [
@@ -168,18 +174,18 @@
     }
   ],
   "two87g": {
-    "as_of": "2026-09",
-    "count": "130+ agreements",
+    "as_of": "2026-11-05",
+    "count": "146 agreements",
     "summary": {
-      "en": "Grew from a handful in early 2025 to 106 by June 2026 and 130+ by September, mostly task-force model; Schuylkill County alone has about 14. Philadelphia's April 2026 'ICE Out' package bars city police from 287(g); Bucks County's sheriff ended its agreement in January 2026. No state law mandates or bans participation.",
-      "es": "Pasó de un puñado a principios de 2025 a 106 en junio de 2026 y más de 130 en septiembre, en su mayoría modelo de fuerza de tarea; solo el condado de Schuylkill tiene unos 14. El paquete 'ICE Out' de Filadelfia de abril de 2026 prohíbe a la policía municipal participar en 287(g); el alguacil del condado de Bucks terminó su acuerdo en enero de 2026. Ninguna ley estatal obliga ni prohíbe la participación."
+      "en": "Grew from a handful in early 2025 to 106 by June 2026 130+ by September and 146 by November 2026; all but three are task-force model; Schuylkill County alone has about 14. Philadelphia's April 2026 'ICE Out' package bars city police from 287(g); Bucks County's sheriff ended its agreement in January 2026. No state law mandates or bans participation.",
+      "es": "Pasó de un puñado a principios de 2025 a 106 en junio de 2026 más de 130 en septiembre y 146 en noviembre de 2026; todas salvo tres son del modelo de fuerza de tarea; solo el condado de Schuylkill tiene unos 14. El paquete 'ICE Out' de Filadelfia de abril de 2026 prohíbe a la policía municipal participar en 287(g); el alguacil del condado de Bucks terminó su acuerdo en enero de 2026. Ninguna ley estatal obliga ni prohíbe la participación."
     },
-    "url": "https://www.inquirer.com/opinion/pennsylvania-immigration-arrests-287g-local-police-collaboration-20260910.html"
+    "url": "https://www.inquirer.com/news/ice-arrests-pennsylvania-police-287g--20261105.html"
   },
   "unverified": [
     "Statewide total detained for ICE",
     "Pennsylvania ICE arrests for a month after January 2026",
     "Pike County facility phone"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-02"
 }

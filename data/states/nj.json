@@ -3,14 +3,15 @@
   "name": "New Jersey",
   "name_es": "Nueva Jersey",
   "summary": {
-    "en": "New Jersey's enforcement story centers on Delaney Hall in Newark, a GEO Group facility of about 1,100 beds that opened in May 2025 and has seen two detainee deaths (December 2025 and August 1, 2026), a May 2026 hunger strike by roughly 300 detainees, and a June 2026 state lawsuit after health inspectors were denied access. Gov. Sherrill signed bills on March 25, 2026 codifying the Immigrant Trust Directive and barring local 287(g) participation. ICE arrests in New Jersey still hit 2,080 in July 2026, the highest monthly total in four years.",
-    "es": "La historia de la aplicación en Nueva Jersey se centra en Delaney Hall, en Newark, un centro de GEO Group de unas 1,100 camas que abrió en mayo de 2025 y ha registrado dos muertes de detenidos (diciembre de 2025 y 1 de agosto de 2026), una huelga de hambre de unos 300 detenidos en mayo de 2026 y una demanda estatal en junio de 2026 tras negarse el acceso a inspectores de salud. La gobernadora Sherrill firmó el 25 de marzo de 2026 leyes que codifican la Directiva de Confianza del Inmigrante y prohíben la participación local en 287(g). Aun así, los arrestos de ICE en Nueva Jersey llegaron a 2,080 en julio de 2026, el total mensual más alto en cuatro años."
+    "en": "New Jersey's enforcement story centers on Delaney Hall in Newark, a GEO Group facility of about 1,100 beds that opened in May 2025 and has seen three detainee deaths (December 2025, July 2026 and August 1, 2026), a May 2026 hunger strike by roughly 300 detainees, and a June 2026 state lawsuit after health inspectors were denied access. Gov. Sherrill signed bills on March 25, 2026 codifying the Immigrant Trust Directive and barring local 287(g) participation. ICE arrests in New Jersey still hit 2,080 in July 2026, the highest monthly total in four years.",
+    "es": "La historia de la aplicación en Nueva Jersey se centra en Delaney Hall, en Newark, un centro de GEO Group de unas 1,100 camas que abrió en mayo de 2025 y ha registrado tres muertes de detenidos (diciembre de 2025, julio de 2026 y 1 de agosto de 2026), una huelga de hambre de unos 300 detenidos en mayo de 2026 y una demanda estatal en junio de 2026 tras negarse el acceso a inspectores de salud. La gobernadora Sherrill firmó el 25 de marzo de 2026 leyes que codifican la Directiva de Confianza del Inmigrante y prohíben la participación local en 287(g). Aun así, los arrestos de ICE en Nueva Jersey llegaron a 2,080 en julio de 2026, el total mensual más alto en cuatro años."
   },
   "summary_sources": [
     "https://newjerseymonitor.com/2026/09/08/womans-path-through-ice-detention/",
     "https://documentedny.com/2026/08/04/delaney-hall-detainee-death-lopez-cornejo-nj/",
     "https://abcnews.com/US/newark-sue-feds-close-delaney-hall-ice-facility/story?id=133513879",
-    "https://newjerseymonitor.com/2026/03/25/gov-sherrill-signs-bills-immigration-enforcement/"
+    "https://newjerseymonitor.com/2026/03/25/gov-sherrill-signs-bills-immigration-enforcement/",
+    "https://www.aclu.org/news/immigrants-rights/a-congressman-questioned-reports-of-deadly-conditions-at-an-ice-detention-center-then-two-more-people-died"
   ],
   "stats": [
     {
@@ -106,8 +107,8 @@
       "size": "~1,100 beds",
       "phone": null,
       "note_2026": {
-        "en": "Two deaths (Dec 2025, Aug 1, 2026); state AG sued June 2026 after inspectors were denied access; ~300-person hunger strike May 2026",
-        "es": "Dos muertes (dic. 2025, 1 ago. 2026); el Fiscal General demandó en junio de 2026 tras negarse el acceso a inspectores; huelga de hambre de ~300 personas en mayo de 2026"
+        "en": "Three deaths (Dec 2025, Jul 2026, Aug 1, 2026); state AG sued June 2026 after inspectors were denied access; ~300-person hunger strike May 2026",
+        "es": "Tres muertes (dic. 2025, jul. 2026, 1 ago. 2026); el Fiscal General demandó en junio de 2026 tras negarse el acceso a inspectores; huelga de hambre de ~300 personas en mayo de 2026"
       },
       "note_url": "https://abcnews.com/US/newark-sue-feds-close-delaney-hall-ice-facility/story?id=133513879",
       "url": "https://newjerseymonitor.com/2026/09/08/womans-path-through-ice-detention/"
@@ -149,5 +150,5 @@
     "Statewide total detained for ICE",
     "Delaney Hall phone"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-02"
 }
