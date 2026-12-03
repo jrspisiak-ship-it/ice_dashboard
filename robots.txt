@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /correct
+Disallow: /correct.html
+
+Sitemap: https://civicshieldproject.org/sitemap.xml

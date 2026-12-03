@@ -1,6 +1,11 @@
 # Send the netlify.app address to the custom domain so there is one canonical URL
 https://civicshield-project.netlify.app/*  https://civicshieldproject.org/:splat  301!
 
+# Repo files that are not part of the site
+/README.md      /404.html  404!
+/netlify.toml   /404.html  404!
+/.gitignore     /404.html  404!
+
 # Clean URLs (200 = serve the file, URL stays as typed)
 /help          /help.html      200
 /es            /es.html        200

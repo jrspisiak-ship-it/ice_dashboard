@@ -9,6 +9,7 @@
     Referrer-Policy = "no-referrer"
     Permissions-Policy = "geolocation=(), camera=(), microphone=()"
     Strict-Transport-Security = "max-age=31536000; includeSubDomains"
+    Cross-Origin-Opener-Policy = "same-origin"
     # Same policy the pages already enforce via <meta>, delivered as a header so it also covers
     # correct.html (the form page) and adds frame-ancestors, which <meta> cannot set.
     # form-action is 'self' here; index/es/help keep 'none' through their own <meta> policy
