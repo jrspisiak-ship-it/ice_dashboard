@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "detention": {
     "title": {
       "en": "People held in ICE detention",
@@ -7,8 +7,8 @@
     },
     "unit": "people",
     "note": {
-      "en": "Point-in-time counts from ICE data as compiled by TRAC (Syracuse University). Gap in late 2025 reflects the government shutdown reporting pause.",
-      "es": "Conteos puntuales de datos de ICE compilados por TRAC (Universidad de Syracuse). El vacío a fines de 2025 refleja la pausa de reportes durante el cierre del gobierno."
+      "en": "Point-in-time counts from ICE data as compiled by TRAC (Syracuse University). Gap in late 2025 reflects the government shutdown reporting pause. ICE has not published detention figures since July 11, 2026; the July 30, 2026 point is from a GAO report (Nov 19, 2026).",
+      "es": "Conteos puntuales de datos de ICE compilados por TRAC (Universidad de Syracuse). El vacío a fines de 2025 refleja la pausa de reportes durante el cierre del gobierno. ICE no ha publicado cifras de detención desde el 11 de julio de 2026; el punto del 30 de julio de 2026 proviene de un informe de la GAO (19 nov. 2026)."
     },
     "points": [
       {
@@ -80,6 +80,11 @@
         "date": "2026-07-11",
         "value": 65765,
         "url": "https://tracreports.org/immigration/quickfacts/"
+      },
+      {
+        "date": "2026-07-30",
+        "value": 67180,
+        "url": "https://files.gao.gov/reports/GAO-27-108665/index.html"
       }
     ]
   },

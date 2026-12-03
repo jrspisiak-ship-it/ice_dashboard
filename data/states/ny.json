@@ -62,8 +62,8 @@
       "name": "NYC Immigration Legal Support Hotline (Rapid Response Legal Collaborative)",
       "phone": "800-354-0365",
       "hours": {
-        "en": "Mon–Fri 9am–6pm (Mon/Wed to 8pm)",
-        "es": "Lun–Vie 9am–6pm (Lun/Mié hasta 8pm)"
+        "en": "Mon–Fri 9am–8pm; Sat–Sun 9am–5pm",
+        "es": "Lun–Vie 9am–8pm; Sáb–Dom 9am–5pm"
       },
       "languages": "Español / English / 7 more",
       "what": {
@@ -207,5 +207,5 @@
     "Statewide total detained for ICE",
     "Batavia facility phone"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-02"
 }
