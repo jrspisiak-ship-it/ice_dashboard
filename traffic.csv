@@ -1,2 +1,2 @@
 date_et,window_start_utc,window_end_utc,page_views,pv_home,pv_es,pv_help,pv_cyber,pv_other,total_requests,ua_browser,ua_ai_agent,ua_crawler,ua_page_preview,ua_tooling,ua_other,ref_google,ref_other_search,err_4xx,err_5xx,probes,probe_hits_200,top_country,us_share_pct,notes
-2026-12-03,2026-12-02T17:13Z,2026-12-03T17:13Z,39,37,0,1,1,0,693,388,102,11,52,36,104,3,2,,0,,0,IT,37,"first snapshot (taken by hand); ~320 probe requests from one Italian scanner, all 404"
+2026-12-03,2026-12-03T04:52Z,2026-12-04T04:52Z,58,40,1,1,16,0,790,532,72,6,33,47,100,7,0,357,0,336,0,US,42,"scanner (mostly IT) probing .env/wp-/php paths, all 404/301 except one xmlrpc.php request the client aborted (499, nothing served); replaces earlier hand snapshot"
