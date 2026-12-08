@@ -1,15 +1,34 @@
 {
-  "reviewed": "2026-11-30",
+  "reviewed": "2026-12-07",
   "window": {
-    "en": "Oct 31 – Nov 30, 2026",
-    "es": "31 oct. – 30 nov. de 2026"
+    "en": "Nov 7 – Dec 7, 2026",
+    "es": "7 nov. – 7 dic. de 2026"
   },
   "supporters": [
     {
-      "url": "https://www.ajc.com/news/2026/11/appeals-court-grants-trump-request-to-halt-order-restoring-venezuelan-tps/",
+      "url": "https://www.kxan.com/investigations/texas-sheriffs-face-dec-1-deadline-to-partner-with-ice-some-applications-pending/amp/",
       "outlet": {
-        "en": "AP via AJC",
-        "es": "AP vía AJC"
+        "en": "KXAN Austin",
+        "es": "KXAN Austin"
+      },
+      "date_label": {
+        "en": "Nov 30, 2026",
+        "es": "30 nov. 2026"
+      },
+      "headline": {
+        "en": "Texas sheriffs hit Dec. 1 deadline to partner with ICE, some applications pending",
+        "es": "Alguaciles de Texas llegan a la fecha límite del 1 de diciembre para asociarse con ICE; algunas solicitudes siguen pendientes"
+      },
+      "summary": {
+        "en": "Texas law SB 8 requires sheriffs in 232 of the state's 254 counties to sign 287(g) agreements with ICE by Dec. 1. As of Nov. 30, all but 17 of those counties appeared on ICE's list, including Dallas, Hays and Travis; El Paso's application, filed in June, was still pending.",
+        "es": "La ley SB 8 de Texas exige que los alguaciles de 232 de los 254 condados del estado firmen acuerdos 287(g) con ICE antes del 1 de diciembre. Al 30 de noviembre, todos esos condados salvo 17 figuraban en la lista de ICE, incluidos Dallas, Hays y Travis; la solicitud de El Paso, presentada en junio, seguía pendiente."
+      }
+    },
+    {
+      "url": "https://www.wsoctv.com/news/world/appeals-court-grants/3QQU5ONXQQ3ILFF37AS73C6AGI/",
+      "outlet": {
+        "en": "AP via WSOC-TV",
+        "es": "AP vía WSOC-TV"
       },
       "date_label": {
         "en": "Nov 19, 2026",
@@ -20,8 +39,8 @@
         "es": "Tribunal de apelaciones concede la solicitud de Trump de frenar la orden que restablecía el TPS para venezolanos"
       },
       "summary": {
-        "en": "The 9th Circuit kept frozen a lower-court order that would have restored Temporary Protected Status for Venezuelans, so the administration can keep detaining and deporting former TPS holders while the appeal continues. Federal attorneys said about 1,800 are detained and about 330 are in deportation proceedings.",
-        "es": "El Noveno Circuito mantuvo congelada una orden de un tribunal inferior que habría restablecido el Estatus de Protección Temporal (TPS) para venezolanos, por lo que el gobierno puede seguir deteniendo y deportando a antiguos beneficiarios del TPS mientras continúa la apelación. Abogados federales dijeron que unos 1,800 están detenidos y unos 330 están en proceso de deportación."
+        "en": "The 9th Circuit kept frozen a lower-court order that would have restored Temporary Protected Status for about 600,000 Venezuelans, so the government can keep detaining and deporting former TPS holders until seven days after a full ruling. About 1,800 are detained and about 330 are in deportation proceedings.",
+        "es": "El Noveno Circuito mantuvo congelada una orden de un tribunal inferior que habría restablecido el Estatus de Protección Temporal (TPS) para unos 600,000 venezolanos, por lo que el gobierno puede seguir deteniendo y deportando a antiguos beneficiarios del TPS hasta siete días después de un fallo definitivo. Unos 1,800 están detenidos y unos 330 están en proceso de deportación."
       }
     },
     {
@@ -44,29 +63,29 @@
       }
     },
     {
-      "url": "https://www.thestar.com.my/news/world/2026/11/14/supreme-court-will-weigh-trump039s-asylum-restrictions-at-us-mexico-border",
+      "url": "https://www.scotusblog.com/2026/11/supreme-court-agrees-to-hear-case-on-trump-administrations-suspension-of-asylum/",
       "outlet": {
-        "en": "Reuters (via The Star)",
-        "es": "Reuters (vía The Star)"
+        "en": "SCOTUSblog",
+        "es": "SCOTUSblog"
       },
       "date_label": {
         "en": "Nov 13, 2026",
         "es": "13 nov. 2026"
       },
       "headline": {
-        "en": "Supreme Court will weigh Trump's asylum restrictions at US-Mexico border",
-        "es": "La Corte Suprema evaluará las restricciones de Trump al asilo en la frontera entre EE. UU. y México"
+        "en": "Supreme Court agrees to hear case on Trump administration's suspension of asylum",
+        "es": "La Corte Suprema acepta escuchar el caso sobre la suspensión del asilo por parte del gobierno de Trump"
       },
       "summary": {
-        "en": "The Supreme Court agreed to hear the administration's appeal of rulings that found it exceeded its authority by restricting asylum at the southern border, with a decision expected by the end of June. Separately, the justices will hear arguments on Dec. 9 over deportations to third countries.",
-        "es": "La Corte Suprema aceptó escuchar la apelación del gobierno contra fallos que concluyeron que se excedió en su autoridad al restringir el asilo en la frontera sur, y se espera una decisión antes de fines de junio. Por separado, los jueces escucharán argumentos el 9 de diciembre sobre deportaciones a terceros países."
+        "en": "The Supreme Court took up the administration's appeal of rulings against its 2025 proclamation limiting asylum at the southern border. Lower-court orders against the policy remain on hold during the appeal, so the asylum limits stay in effect for now; arguments are likely in the spring.",
+        "es": "La Corte Suprema aceptó la apelación del gobierno contra fallos que se oponen a su proclamación de 2025 que limita el asilo en la frontera sur. Las órdenes de tribunales inferiores contra la política siguen suspendidas durante la apelación, por lo que los límites al asilo continúan vigentes por ahora; los argumentos probablemente serán en primavera."
       }
     },
     {
-      "url": "https://www.ajc.com/news/2026/11/ice-reports-record-high-immigration-arrests-and-deportations-since-trumps-return-to-white-house/",
+      "url": "https://www.boston25news.com/news/politics/ice-reports-record/LRF4DY3S445ENHGHHNJDEXY7A4/",
       "outlet": {
-        "en": "AP via AJC",
-        "es": "AP vía AJC"
+        "en": "AP via Boston 25 News",
+        "es": "AP vía Boston 25 News"
       },
       "date_label": {
         "en": "Nov 12, 2026",
@@ -77,31 +96,69 @@
         "es": "ICE reporta cifras récord de arrestos y deportaciones desde el regreso de Trump a la Casa Blanca"
       },
       "summary": {
-        "en": "DHS says ICE deported 483,200 people in fiscal 2026, up 9% from the previous record, and arrested nearly 475,000 people over 12 months. AP noted the release gave few details, and an independent analysis found about a quarter of July deportees had criminal convictions.",
-        "es": "El DHS dice que ICE deportó a 483,200 personas en el año fiscal 2026, 9% más que el récord anterior, y arrestó a casi 475,000 personas en 12 meses. AP señaló que el comunicado dio pocos detalles, y un análisis independiente encontró que cerca de una cuarta parte de los deportados en julio tenía condenas penales."
-      }
-    },
-    {
-      "url": "https://www.cbsnews.com/news/ice-crackdown-stephen-miller-illegal-immigration/",
-      "outlet": {
-        "en": "CBS News",
-        "es": "CBS News"
-      },
-      "date_label": {
-        "en": "Nov 8, 2026",
-        "es": "8 nov. 2026"
-      },
-      "headline": {
-        "en": "ICE unlikely to scale back crackdown, sources say, citing Stephen Miller's promotion",
-        "es": "Es poco probable que ICE reduzca su ofensiva, según fuentes, que citan el ascenso de Stephen Miller"
-      },
-      "summary": {
-        "en": "U.S. officials told CBS News that ICE has been told to aim for about 2,700 arrests a day, up from 2,000 before the midterms, after Stephen Miller became White House chief of staff. DHS and the White House said enforcement will not slow down; Democrats take control of Congress in January and may seek oversight and funding limits.",
-        "es": "Funcionarios estadounidenses dijeron a CBS News que se le indicó a ICE apuntar a unos 2,700 arrestos diarios, frente a 2,000 antes de las elecciones de medio término, después de que Stephen Miller se convirtiera en jefe de gabinete de la Casa Blanca. El DHS y la Casa Blanca dijeron que la aplicación de la ley no disminuirá; los demócratas asumen el control del Congreso en enero y podrían buscar supervisión y límites de financiamiento."
+        "en": "DHS says ICE deported 483,200 people in fiscal 2026, up 9% from the previous record and 78% from 2024. AP noted the release gave few details, and independent data for July found about a quarter of deportees had criminal convictions.",
+        "es": "El DHS dice que ICE deportó a 483,200 personas en el año fiscal 2026, 9% más que el récord anterior y 78% más que en 2024. AP señaló que el comunicado dio pocos detalles, y datos independientes de julio indican que cerca de una cuarta parte de los deportados tenía condenas penales."
       }
     }
   ],
   "critics": [
+    {
+      "url": "https://www.pbs.org/newshour/politics/judge-strikes-down-trump-administration-policy-that-allows-detention-of-refugees-in-country-legally",
+      "outlet": {
+        "en": "AP via PBS NewsHour",
+        "es": "AP vía PBS NewsHour"
+      },
+      "date_label": {
+        "en": "Dec 5, 2026",
+        "es": "5 dic. 2026"
+      },
+      "headline": {
+        "en": "Judge strikes down Trump administration policy that allows detention of refugees in country legally",
+        "es": "Juez anula la política del gobierno de Trump que permite detener a refugiados que están legalmente en el país"
+      },
+      "summary": {
+        "en": "Federal Judge Richard Stearns in Boston vacated a policy requiring refugees to return to federal custody one year after admission for review of their green-card status. The ruling covers a class of refugees who are in the U.S. lawfully but are not yet permanent residents.",
+        "es": "El juez federal Richard Stearns, en Boston, anuló una política que obligaba a los refugiados a regresar a custodia federal un año después de su admisión para revisar su estatus de residencia permanente. El fallo cubre a una clase de refugiados que están legalmente en EE. UU. pero que aún no son residentes permanentes."
+      }
+    },
+    {
+      "url": "https://abcnews.com/US/ice-loosened-training-standards-thousands-officers-internal-watchdog/story?id=138631497",
+      "outlet": {
+        "en": "ABC News",
+        "es": "ABC News"
+      },
+      "date_label": {
+        "en": "Dec 3, 2026",
+        "es": "3 dic. 2026"
+      },
+      "headline": {
+        "en": "ICE loosened training standards for thousands of officers, internal watchdog finds",
+        "es": "ICE relajó los estándares de capacitación de miles de agentes, según un organismo de control interno"
+      },
+      "summary": {
+        "en": "The DHS inspector general found ICE cut its basic academy from 72 to 42 days during its hiring surge and that 84% of field offices did not properly run on-the-job training. ICE says it restored the 72-day course for classes starting July 1, 2026.",
+        "es": "El inspector general del DHS concluyó que ICE redujo su academia básica de 72 a 42 días durante su ola de contrataciones y que el 84% de las oficinas de campo no aplicó correctamente la capacitación en el trabajo. ICE dice que restableció el curso de 72 días para las clases iniciadas a partir del 1 de julio de 2026."
+      }
+    },
+    {
+      "url": "https://www.ajc.com/news/2026/12/lawsuit-challenges-2024-bill-requiring-local-police-cooperation-with-ice/",
+      "outlet": {
+        "en": "The Atlanta Journal-Constitution",
+        "es": "The Atlanta Journal-Constitution"
+      },
+      "date_label": {
+        "en": "Dec 3, 2026",
+        "es": "3 dic. 2026"
+      },
+      "headline": {
+        "en": "Kemp, Georgia sheriffs sued over ICE cooperation",
+        "es": "Demandan a Kemp y a alguaciles de Georgia por su cooperación con ICE"
+      },
+      "summary": {
+        "en": "The UFW Foundation and individual plaintiffs sued Gov. Brian Kemp, Attorney General Chris Carr and seven South Georgia sheriffs, arguing that HB 1105's requirement to honor ICE detainers amounts to warrantless arrests. One plaintiff is a U.S. citizen who was stopped in Camden County and never cited.",
+        "es": "La UFW Foundation y demandantes individuales demandaron al gobernador Brian Kemp, al fiscal general Chris Carr y a siete alguaciles del sur de Georgia, alegando que la obligación de la ley HB 1105 de cumplir las órdenes de retención (detainers) de ICE equivale a arrestos sin orden judicial. Uno de los demandantes es un ciudadano estadounidense al que detuvieron en el condado de Camden y nunca recibió una citación."
+      }
+    },
     {
       "url": "https://www.kpbs.org/news/border-immigration/2026/11/25/san-diego-judge-temporarily-blocks-ice-from-redetaining-people-at-check-ins",
       "outlet": {
@@ -122,103 +179,46 @@
       }
     },
     {
-      "url": "https://abcnews.com/Politics/judge-blocks-latest-trump-effort-restrict-birthright-citizenship/story?id=138451919",
-      "outlet": {
-        "en": "ABC News",
-        "es": "ABC News"
-      },
-      "date_label": {
-        "en": "Nov 25, 2026",
-        "es": "25 nov. 2026"
-      },
-      "headline": {
-        "en": "Judge blocks latest Trump effort to restrict birthright citizenship",
-        "es": "Juez bloquea el más reciente intento de Trump de restringir la ciudadanía por nacimiento"
-      },
-      "summary": {
-        "en": "Judge Christopher Cooper in Washington blocked an August 2026 executive order that sought to deny citizenship to some U.S.-born children, including children of certain foreign-government workers and those born through commercial surrogacy, and certified a class of affected children. The White House criticized the ruling.",
-        "es": "El juez Christopher Cooper, en Washington, bloqueó una orden ejecutiva de agosto de 2026 que buscaba negar la ciudadanía a algunos niños nacidos en EE. UU., incluidos hijos de ciertos empleados de gobiernos extranjeros y los nacidos mediante gestación subrogada comercial, y certificó una clase de niños afectados. La Casa Blanca criticó el fallo."
-      }
-    },
-    {
-      "url": "https://www.ajc.com/news/2026/11/georgia-police-unofficially-help-ice-arrests/",
+      "url": "https://www.ajc.com/news/2026/11/ice-paid-millions-empty-beds/",
       "outlet": {
         "en": "The Atlanta Journal-Constitution",
         "es": "The Atlanta Journal-Constitution"
       },
       "date_label": {
-        "en": "Nov 19, 2026",
-        "es": "19 nov. 2026"
+        "en": "Nov 24, 2026",
+        "es": "24 nov. 2026"
       },
       "headline": {
-        "en": "Georgia deputies quietly helped ICE. Now an officer faces a criminal probe.",
-        "es": "Agentes del sheriff en Georgia ayudaron discretamente a ICE. Ahora un oficial enfrenta una investigación penal."
+        "en": "ICE paid millions for empty beds; GAO warns of 'significant waste'",
+        "es": "ICE pagó millones por camas vacías; la GAO advierte de un \"desperdicio significativo\""
       },
       "summary": {
-        "en": "An AJC review found traffic stops in Habersham and Camden counties led to about 17 immigration arrests this year outside the formal 287(g) program, and the GBI opened a use-of-force investigation after a stop where a passenger was tased. About 90 Georgia agencies take part in 287(g).",
-        "es": "Una revisión del AJC encontró que paradas de tráfico en los condados de Habersham y Camden resultaron en unos 17 arrestos migratorios este año fuera del programa formal 287(g), y la GBI abrió una investigación por uso de la fuerza tras una parada en la que un pasajero recibió una descarga de táser. Unas 90 agencias de Georgia participan en el 287(g)."
-      }
-    },
-    {
-      "url": "https://time.com/article/2026/11/19/democratic-senator-ICE-deaths-bill/",
-      "outlet": {
-        "en": "TIME",
-        "es": "TIME"
-      },
-      "date_label": {
-        "en": "Nov 19, 2026",
-        "es": "19 nov. 2026"
-      },
-      "headline": {
-        "en": "Senator Unveils Bill to Force More Disclosure of Deaths in ICE Custody",
-        "es": "Senador presenta proyecto de ley para obligar a divulgar más información sobre muertes bajo custodia de ICE"
-      },
-      "summary": {
-        "en": "Sen. Andy Kim proposed requiring ICE to report detainee deaths within 30 days instead of 90. ICE has reported 29 detention deaths in 2026, second only to 33 in 2025, including three at Delaney Hall in New Jersey in under eight months.",
-        "es": "El senador Andy Kim propuso exigir que ICE informe las muertes de detenidos en 30 días en lugar de 90. ICE ha informado 29 muertes en detención en 2026, solo por debajo de las 33 de 2025, incluidas tres en Delaney Hall, en Nueva Jersey, en menos de ocho meses."
-      }
-    },
-    {
-      "url": "https://mprnews.org/story/2026/11/18/colorado-judge-finds-ice-in-contempt-for-instant-rearrests-borrowed-from-minnesota-agents",
-      "outlet": {
-        "en": "MPR News",
-        "es": "MPR News"
-      },
-      "date_label": {
-        "en": "Nov 18, 2026",
-        "es": "18 nov. 2026"
-      },
-      "headline": {
-        "en": "Colorado judge finds ICE in contempt for instant re-arrests borrowed from Minnesota agents",
-        "es": "Jueza de Colorado declara en desacato a ICE por arrestos inmediatos copiados de agentes de Minnesota"
-      },
-      "summary": {
-        "en": "Judge Charlotte Sweeney held ICE officials in contempt for re-arresting people moments after courts ordered them released; ICE re-arrested at least 18 people between Oct. 27 and Nov. 4. She imposed no further penalty because ICE testified the practice has stopped.",
-        "es": "La jueza Charlotte Sweeney declaró en desacato a funcionarios de ICE por volver a arrestar a personas momentos después de que los tribunales ordenaran su liberación; ICE volvió a arrestar al menos a 18 personas entre el 27 de octubre y el 4 de noviembre. No impuso otra sanción porque ICE testificó que la práctica ya cesó."
+        "en": "A GAO report found ICE paid about $13 million a month for unused guaranteed beds at five detention centers, including about $540,000 a month at Folkston, Georgia. ICE also bought 11 warehouses, paying $68 million for one in Oakwood, and plans to sell seven of them.",
+        "es": "Un informe de la GAO concluyó que ICE pagó unos $13 millones al mes por camas garantizadas sin usar en cinco centros de detención, incluidos unos $540,000 al mes en Folkston, Georgia. ICE también compró 11 almacenes, pagó $68 millones por uno en Oakwood y planea vender siete de ellos."
       }
     }
   ],
   "also": [
     {
-      "url": "https://www.scotusblog.com/2026/11/supreme-court-agrees-to-hear-case-on-trump-administrations-suspension-of-asylum/",
+      "url": "https://scotusblog.com/2026/12/justices-to-hear-challenge-to-trump-administrations-deportation-of-immigrants-to-third-party-cou/",
       "text": {
-        "en": "the asylum case is Mullin v. Refugee and Immigrant Center for Education and Legal Services (No. 26-239); the justices declined to take up the government's class-action question",
-        "es": "el caso de asilo es Mullin v. Refugee and Immigrant Center for Education and Legal Services (n.º 26-239); los jueces no aceptaron revisar la cuestión de la demanda colectiva planteada por el gobierno"
+        "en": "the Supreme Court hears arguments Dec. 9 in DHS v. D.V.D. on deportations to third countries; such removals continue while the case is pending",
+        "es": "la Corte Suprema escucha argumentos el 9 de diciembre en DHS v. D.V.D. sobre deportaciones a terceros países; esas remociones continúan mientras el caso está pendiente"
       },
       "link": {
-        "en": "SCOTUSblog, Nov 13",
-        "es": "SCOTUSblog, 13 nov."
+        "en": "SCOTUSblog, Dec 4",
+        "es": "SCOTUSblog, 4 dic."
       }
     },
     {
-      "url": "https://katu.com/news/nation-world/sec-mullin-open-to-permanent-legal-status-for-those-under-daca-but-no-amnesty-report-60-minutes-donald-trump",
+      "url": "https://www.ajc.com/news/2026/11/twin-georgia-soccer-stars-in-ice-detention/",
       "text": {
-        "en": "DHS Secretary Markwayne Mullin said he is open to a deal in Congress giving DACA recipients permanent legal status but rejected broader amnesty; no bill exists yet",
-        "es": "el secretario del DHS, Markwayne Mullin, dijo estar abierto a un acuerdo en el Congreso que dé estatus legal permanente a los beneficiarios de DACA, pero rechazó una amnistía más amplia; aún no existe un proyecto de ley"
+        "en": "two Gwinnett County graduates with work permits and pending asylum cases were detained after an Alabama traffic stop; DHS says a pending application does not give legal status",
+        "es": "dos graduados del condado de Gwinnett con permisos de trabajo y casos de asilo pendientes fueron detenidos tras una parada de tráfico en Alabama; el DHS dice que una solicitud pendiente no otorga estatus legal"
       },
       "link": {
-        "en": "The National News Desk via KATU, Nov 9",
-        "es": "The National News Desk vía KATU, 9 nov."
+        "en": "AJC, Nov 14",
+        "es": "AJC, 14 nov."
       }
     }
   ]
