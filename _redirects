@@ -24,6 +24,11 @@ https://civicshield-project.netlify.app/*  https://civicshieldproject.org/:splat
 /pa            /index.html?state=PA#georgia   302
 /ga            /index.html?state=GA#georgia   302
 
+# Printed flyers (QR codes): short links that land on the help page.
+# 302, not 301, so phones don't cache the jump and every scan shows up in the request log.
+/go/flyer      /help.html            302
+/go/volante    /help.html?lang=es    302
+
 # Old location of the dashboard
 /data.html     /               301
 /data          /               301
