@@ -1,213 +1,235 @@
 {
-  "reviewed": "2026-12-14",
+  "reviewed": "2026-12-21",
   "window": {
-    "en": "Nov 14 – Dec 14, 2026",
-    "es": "14 nov. – 14 dic. de 2026"
+    "en": "Nov 21 – Dec 21, 2026",
+    "es": "21 nov. – 21 dic. de 2026"
   },
   "supporters": [
     {
-      "url": "https://www.foxnews.com/politics/exclusive-trump-delivers-19-straight-months-zero-border-releases-encounters-hit-historic-low",
+      "url": "https://yahoo.com/news/us/articles/homan-vows-ice-step-arrests-041550752.html",
       "outlet": {
-        "en": "Fox News",
-        "es": "Fox News"
+        "en": "The Hill (via Yahoo News)",
+        "es": "The Hill (vía Yahoo News)"
+      },
+      "date_label": {
+        "en": "Dec 19, 2026",
+        "es": "19 dic. 2026"
+      },
+      "headline": {
+        "en": "Homan vows ICE will step up arrests next year: 'You ain't seen s— yet'",
+        "es": "Homan promete que ICE aumentará los arrestos el próximo año: 'Todavía no han visto nada'"
+      },
+      "summary": {
+        "en": "White House border czar Tom Homan told a Turning Point USA conference that ICE will increase arrests in the last two years of the term. DHS figures for fiscal 2026 show more than 491,000 ICE arrests and 483,000 deportations, the highest in the agency's history.",
+        "es": "El zar fronterizo de la Casa Blanca, Tom Homan, dijo en una conferencia de Turning Point USA que ICE aumentará los arrestos en los últimos dos años del mandato. Las cifras del DHS para el año fiscal 2026 muestran más de 491,000 arrestos de ICE y 483,000 deportaciones, las más altas en la historia de la agencia."
+      }
+    },
+    {
+      "url": "https://pbs.org/newshour/politics/trump-administration-is-ending-temporary-protected-status-for-sudanese-nationals",
+      "outlet": {
+        "en": "AP via PBS NewsHour",
+        "es": "AP vía PBS NewsHour"
+      },
+      "date_label": {
+        "en": "Dec 17, 2026",
+        "es": "17 dic. 2026"
+      },
+      "headline": {
+        "en": "Trump administration is ending Temporary Protected Status for Sudanese nationals",
+        "es": "El gobierno de Trump pone fin al Estatus de Protección Temporal para los ciudadanos de Sudán"
+      },
+      "summary": {
+        "en": "DHS is ending TPS for nearly 1,800 Sudanese nationals; those with no other legal status have 60 days after the Federal Register notice to leave. Sudan is the 15th country to lose TPS under this administration, after Lebanon earlier this month.",
+        "es": "El DHS pone fin al TPS para casi 1,800 ciudadanos sudaneses; quienes no tengan otro estatus legal tienen 60 días a partir del aviso en el Registro Federal para salir del país. Sudán es el 15.º país que pierde el TPS bajo este gobierno, después del Líbano a principios de este mes."
+      }
+    },
+    {
+      "url": "https://www.axios.com/local/houston/2026/12/16/doj-sues-houston-ice-cooperation-whitmire-stands-firm",
+      "outlet": {
+        "en": "Axios Houston",
+        "es": "Axios Houston"
+      },
+      "date_label": {
+        "en": "Dec 16, 2026",
+        "es": "16 dic. 2026"
+      },
+      "headline": {
+        "en": "DOJ sues Houston over ICE cooperation limits",
+        "es": "El Departamento de Justicia demanda a Houston por limitar la cooperación con ICE"
+      },
+      "summary": {
+        "en": "The Justice Department sued Houston over Mayor John Whitmire's order that limits when city police contact ICE. DOJ says it has filed more than 20 suits against states and cities over such policies; Whitmire says he will keep the order.",
+        "es": "El Departamento de Justicia demandó a Houston por la orden del alcalde John Whitmire que limita cuándo la policía de la ciudad contacta a ICE. El Departamento de Justicia dice que ha presentado más de 20 demandas contra estados y ciudades por este tipo de políticas; Whitmire dice que mantendrá la orden."
+      }
+    },
+    {
+      "url": "https://www.latintimes.com/dhs-record-low-border-encounters-zero-releases-602757",
+      "outlet": {
+        "en": "Latin Times",
+        "es": "Latin Times"
       },
       "date_label": {
         "en": "Dec 14, 2026",
         "es": "14 dic. 2026"
       },
       "headline": {
-        "en": "EXCLUSIVE: Trump delivers 19 straight months of zero border releases as encounters hit historic low",
-        "es": "EXCLUSIVA: Trump suma 19 meses seguidos sin liberaciones en la frontera mientras los encuentros llegan a un mínimo histórico"
+        "en": "Border Patrol Reports 19 Months With No Direct Releases as October-November Encounters Hit Record Low",
+        "es": "La Patrulla Fronteriza reporta 19 meses sin liberaciones directas mientras los encuentros de octubre y noviembre llegan a un mínimo récord"
       },
       "summary": {
-        "en": "CBP figures provided to Fox News show 54,950 nationwide encounters in October and November combined, which the article calls the lowest start to a fiscal year on record, and no Border Patrol releases for a 19th straight month. The figures come from the administration.",
-        "es": "Cifras de la CBP entregadas a Fox News muestran 54,950 encuentros a nivel nacional entre octubre y noviembre, lo que el artículo describe como el inicio de año fiscal más bajo registrado, y ninguna liberación por parte de la Patrulla Fronteriza por 19.º mes consecutivo. Las cifras provienen del gobierno."
+        "en": "CBP recorded 54,950 nationwide encounters in October and November, a record-low start to a fiscal year, including 27,596 in November. Border Patrol has gone 19 months without releasing people it apprehends into the country, a count that excludes people later handed to ICE.",
+        "es": "La CBP registró 54,950 encuentros a nivel nacional en octubre y noviembre, un inicio de año fiscal con un mínimo récord, incluidos 27,596 en noviembre. La Patrulla Fronteriza lleva 19 meses sin liberar dentro del país a las personas que detiene, una cifra que excluye a quienes luego son entregados a ICE."
       }
     },
     {
-      "url": "https://www.pbs.org/newshour/world/trump-administration-ends-temporary-status-for-lebanon",
-      "outlet": {
-        "en": "AP via PBS NewsHour",
-        "es": "AP vía PBS NewsHour"
-      },
-      "date_label": {
-        "en": "Dec 10, 2026",
-        "es": "10 dic. 2026"
-      },
-      "headline": {
-        "en": "Trump administration ends Temporary Protected Status for Lebanon",
-        "es": "El gobierno de Trump pone fin al Estatus de Protección Temporal para el Líbano"
-      },
-      "summary": {
-        "en": "DHS is ending TPS for Lebanon, which covered more than 11,000 people. Lebanese nationals with no other legal status have 60 days from the Federal Register notice to leave; Lebanon is the 14th country to lose TPS.",
-        "es": "El DHS pone fin al TPS para el Líbano, que protegía a más de 11,000 personas. Los libaneses que no tengan otro estatus legal tienen 60 días a partir del aviso en el Registro Federal para salir del país; el Líbano es el 14.º país que pierde el TPS."
-      }
-    },
-    {
-      "url": "https://edsource.org/2026/trump-administration-proposes-head-start-eligibility-based-on-immigration-status-finalizes-cuts-to-standards/772134",
-      "outlet": {
-        "en": "EdSource",
-        "es": "EdSource"
-      },
-      "date_label": {
-        "en": "Dec 10, 2026",
-        "es": "10 dic. 2026"
-      },
-      "headline": {
-        "en": "Trump administration proposes Head Start eligibility based on immigration status; finalizes cuts to standards",
-        "es": "El gobierno de Trump propone que la elegibilidad para Head Start dependa del estatus migratorio y aprueba recortes a los estándares"
-      },
-      "summary": {
-        "en": "A proposed HHS rule would require newly enrolling Head Start children and at least one parent to be citizens or have a qualifying legal status, so some U.S.-citizen children could be excluded. A 30-day public comment period began with Federal Register publication on Dec. 11.",
-        "es": "Una norma propuesta por el HHS exigiría que los niños que se inscriban por primera vez en Head Start y al menos uno de sus padres sean ciudadanos o tengan un estatus legal que califique, por lo que algunos niños ciudadanos estadounidenses podrían quedar excluidos. Un período de 30 días para comentarios del público comenzó con su publicación en el Registro Federal el 11 de diciembre."
-      }
-    },
-    {
-      "url": "https://www.axios.com/2026/12/09/supreme-court-trump-third-country-deportation",
-      "outlet": {
-        "en": "Axios",
-        "es": "Axios"
-      },
-      "date_label": {
-        "en": "Dec 9, 2026",
-        "es": "9 dic. 2026"
-      },
-      "headline": {
-        "en": "Supreme Court weighs Trump's third-country deportation reach",
-        "es": "La Corte Suprema evalúa el alcance de las deportaciones de Trump a terceros países"
-      },
-      "summary": {
-        "en": "The Supreme Court heard arguments on the policy of deporting people to countries other than their own; about 29,000 people have been sent to at least 31 such countries. Removals continue while the case is pending, with a 24-hour screening if a person says they fear harm.",
-        "es": "La Corte Suprema escuchó argumentos sobre la política de deportar a personas a países que no son el suyo; unas 29,000 personas han sido enviadas a al menos 31 de esos países. Las remociones continúan mientras el caso está pendiente, con una evaluación en 24 horas si la persona dice temer daño."
-      }
-    },
-    {
-      "url": "https://www.texastribune.org/2026/12/09/daca-challenge-texas-paxton-immigration/",
-      "outlet": {
-        "en": "The Texas Tribune",
-        "es": "The Texas Tribune"
-      },
-      "date_label": {
-        "en": "Dec 9, 2026",
-        "es": "9 dic. 2026"
-      },
-      "headline": {
-        "en": "With a month in office left, Texas AG Paxton asks a federal judge to end DACA nationwide",
-        "es": "Con un mes restante en el cargo, el fiscal general de Texas, Paxton, pide a un juez federal que ponga fin a DACA en todo el país"
-      },
-      "summary": {
-        "en": "Texas and seven other states asked U.S. District Judge Andrew Hanen for a final ruling ending DACA nationwide, which the article says would put about half a million recipients at risk of deportation. For now, current recipients can still renew, but first-time applications remain blocked.",
-        "es": "Texas y otros siete estados pidieron al juez federal Andrew Hanen un fallo definitivo que ponga fin a DACA en todo el país, lo que según el artículo pondría en riesgo de deportación a cerca de medio millón de beneficiarios. Por ahora, los beneficiarios actuales todavía pueden renovar, pero las solicitudes iniciales siguen bloqueadas."
-      }
-    }
-  ],
-  "critics": [
-    {
-      "url": "https://www.denver7.com/news/local-news/mistaken-identity-denver-man-says-ice-wrongfully-detained-him-despite-being-a-us-citizen",
-      "outlet": {
-        "en": "Denver7 (KMGH)",
-        "es": "Denver7 (KMGH)"
-      },
-      "date_label": {
-        "en": "Dec 8, 2026",
-        "es": "8 dic. 2026"
-      },
-      "headline": {
-        "en": "Mistaken identity: Denver man says ICE wrongfully detained him despite being a US citizen",
-        "es": "Confusión de identidad: hombre de Denver dice que ICE lo detuvo injustamente a pesar de ser ciudadano estadounidense"
-      },
-      "summary": {
-        "en": "José Gutiérrez, a Denver-born U.S. citizen, says agents pulled him from his car and handcuffed him on Dec. 3 before checking his ID and releasing him. ICE says he shared a name and birth date with the man they sought and was released once confirmed.",
-        "es": "José Gutiérrez, ciudadano estadounidense nacido en Denver, dice que agentes lo sacaron de su auto y lo esposaron el 3 de diciembre antes de revisar su identificación y dejarlo ir. ICE dice que compartía nombre y fecha de nacimiento con el hombre que buscaban y que fue liberado al confirmarse su identidad."
-      }
-    },
-    {
-      "url": "https://thedailyrecord.com/2026/12/09/us-appeals-court-trump-administration-venezuelans-deportation-protections/",
-      "outlet": {
-        "en": "Reuters via The Daily Record",
-        "es": "Reuters vía The Daily Record"
-      },
-      "date_label": {
-        "en": "Dec 9, 2026",
-        "es": "9 dic. 2026"
-      },
-      "headline": {
-        "en": "Trump administration unlawfully ended Venezuelans' deportation protections, court rules",
-        "es": "El gobierno de Trump puso fin ilegalmente a las protecciones contra la deportación de los venezolanos, dictamina un tribunal"
-      },
-      "summary": {
-        "en": "A 9th Circuit panel again ruled that the government unlawfully ended TPS for about 600,000 Venezuelans. The ruling does not take effect for seven days, and the administration is expected to ask the Supreme Court to step in again.",
-        "es": "Un panel del Noveno Circuito volvió a dictaminar que el gobierno puso fin ilegalmente al TPS de unos 600,000 venezolanos. El fallo no entra en vigor sino hasta siete días después, y se espera que el gobierno vuelva a pedir la intervención de la Corte Suprema."
-      }
-    },
-    {
-      "url": "https://www.wtoc.com/2026/12/03/gov-kemp-multiple-sheriffs-sued-over-bill-mandating-cooperation-with-ice/",
-      "outlet": {
-        "en": "Atlanta News First (via WTOC)",
-        "es": "Atlanta News First (vía WTOC)"
-      },
-      "date_label": {
-        "en": "Dec 3, 2026",
-        "es": "3 dic. 2026"
-      },
-      "headline": {
-        "en": "Gov. Kemp, multiple sheriffs sued over bill mandating cooperation with ICE",
-        "es": "Demandan al gobernador Kemp y a varios alguaciles por la ley que obliga a cooperar con ICE"
-      },
-      "summary": {
-        "en": "The UFW Foundation and three Georgia residents sued Gov. Brian Kemp, Attorney General Chris Carr and seven sheriffs to block parts of Georgia's 2024 law requiring cooperation with ICE, including detainer enforcement. Plaintiffs include a U.S. citizen stopped by Camden County deputies.",
-        "es": "La UFW Foundation y tres residentes de Georgia demandaron al gobernador Brian Kemp, al fiscal general Chris Carr y a siete alguaciles para bloquear partes de la ley de Georgia de 2024 que exige cooperar con ICE, incluido el cumplimiento de las órdenes de retención (detainers). Entre los demandantes hay un ciudadano estadounidense detenido por agentes del condado de Camden."
-      }
-    },
-    {
-      "url": "https://abcnews.com/US/ice-loosened-training-standards-thousands-officers-internal-watchdog/story?id=138631497",
+      "url": "https://www.goodmorningamerica.com/news/story/supreme-court-temporarily-stays-ruling-reinstate-tps-venezuelan-138859597",
       "outlet": {
         "en": "ABC News",
         "es": "ABC News"
       },
       "date_label": {
-        "en": "Dec 3, 2026",
-        "es": "3 dic. 2026"
+        "en": "Dec 11, 2026",
+        "es": "11 dic. 2026"
       },
       "headline": {
-        "en": "ICE loosened training standards for thousands of officers, internal watchdog finds",
-        "es": "ICE relajó los estándares de capacitación de miles de agentes, según un organismo de control interno"
+        "en": "Supreme Court temporarily stays ruling that would reinstate TPS for Venezuelan immigrants",
+        "es": "La Corte Suprema suspende temporalmente el fallo que restablecería el TPS para inmigrantes venezolanos"
       },
       "summary": {
-        "en": "The DHS inspector general found ICE cut its academy from 72 to 42 days during its hiring surge and that 84% of field offices did not properly run on-the-job training. ICE says the 72-day course was restored for classes starting July 1, 2026.",
-        "es": "El inspector general del DHS concluyó que ICE redujo su academia de 72 a 42 días durante su ola de contrataciones y que el 84% de las oficinas de campo no aplicó correctamente la capacitación en el trabajo. ICE dice que restableció el curso de 72 días para las clases iniciadas a partir del 1 de julio de 2026."
+        "en": "Justice Elena Kagan paused a 9th Circuit ruling that the end of Venezuelan TPS was unlawful, so the termination stays in effect for now. The stay is not a ruling on the merits; the full Court is expected to decide after responses due Dec. 18.",
+        "es": "La jueza Elena Kagan suspendió un fallo del Noveno Circuito que declaraba ilegal el fin del TPS para venezolanos, por lo que la terminación sigue vigente por ahora. La suspensión no es una decisión sobre el fondo; se espera que la Corte en pleno decida después de las respuestas que vencían el 18 de diciembre."
+      }
+    }
+  ],
+  "critics": [
+    {
+      "url": "https://www.click2houston.com/news/politics/2026/12/18/federal-judge-bars-us-from-holding-immigrants-awaiting-deportation-at-guantanamo/",
+      "outlet": {
+        "en": "AP via KPRC (Click2Houston)",
+        "es": "AP vía KPRC (Click2Houston)"
+      },
+      "date_label": {
+        "en": "Dec 18, 2026",
+        "es": "18 dic. 2026"
+      },
+      "headline": {
+        "en": "Federal judge bars US from holding immigrants awaiting deportation at Guantanamo",
+        "es": "Jueza federal prohíbe a EE. UU. retener en Guantánamo a inmigrantes en espera de deportación"
+      },
+      "summary": {
+        "en": "U.S. District Judge Sparkle Sooknanan ruled that federal law does not allow DHS to detain immigrants at locations abroad and set aside the Guantanamo detention policy. The government sent 227 people there between June 2025 and February 2026.",
+        "es": "La jueza federal Sparkle Sooknanan dictaminó que la ley federal no permite al DHS detener inmigrantes en lugares fuera del país y anuló la política de detención en Guantánamo. El gobierno envió allí a 227 personas entre junio de 2025 y febrero de 2026."
       }
     },
     {
-      "url": "https://stateline.org/2026/12/01/states-advocates-say-ice-is-forcing-detainees-to-work-without-pay/",
+      "url": "https://chicago.suntimes.com/the-watchdogs/2026/12/18/ice-medical-detention-kentucky-chicago",
       "outlet": {
-        "en": "Stateline",
-        "es": "Stateline"
+        "en": "Chicago Sun-Times",
+        "es": "Chicago Sun-Times"
       },
       "date_label": {
-        "en": "Dec 1, 2026",
-        "es": "1 dic. 2026"
+        "en": "Dec 18, 2026",
+        "es": "18 dic. 2026"
       },
       "headline": {
-        "en": "States, advocates say ICE is forcing detainees to work without pay",
-        "es": "Estados y defensores dicen que ICE obliga a los detenidos a trabajar sin paga"
+        "en": "ICE detainees are racking up medical bills at county jails — even though the feds cover their care",
+        "es": "Detenidos de ICE acumulan cuentas médicas en cárceles de condado, aunque el gobierno federal cubre su atención"
       },
       "summary": {
-        "en": "ICE's 2026 detention standards say detainees in its work program are not entitled to wages, dropping the $1-a-day reference, and states and advocates say that enables unpaid labor. ICE says the program is voluntary and calls claims of forced work false.",
-        "es": "Los estándares de detención de ICE de 2026 dicen que los detenidos en su programa de trabajo no tienen derecho a salario, y eliminan la referencia a $1 al día; estados y defensores dicen que eso permite el trabajo sin paga. ICE dice que el programa es voluntario y califica de falsas las denuncias de trabajo forzado."
+        "en": "Kentucky county jails holding ICE detainees charge fees for sick calls and medicine, even though federal daily rates already pay for care; the ACLU of Kentucky sued over one jail's fees on Dec. 1. At least 38 people died in ICE custody in fiscal 2026, a record.",
+        "es": "Cárceles de condado en Kentucky que retienen a detenidos de ICE cobran por consultas médicas y medicinas, aunque las tarifas diarias federales ya pagan esa atención; la ACLU de Kentucky demandó por los cobros de una cárcel el 1 de diciembre. Al menos 38 personas murieron bajo custodia de ICE en el año fiscal 2026, un récord."
+      }
+    },
+    {
+      "url": "https://news.bloombergtax.com/white-collar-and-criminal-law/trump-dojs-overhaul-of-immigration-appeals-blocked-by-judge",
+      "outlet": {
+        "en": "Bloomberg Law",
+        "es": "Bloomberg Law"
+      },
+      "date_label": {
+        "en": "Dec 17, 2026",
+        "es": "17 dic. 2026"
+      },
+      "headline": {
+        "en": "Trump DOJ's Overhaul of Immigration Appeals Blocked by Judge",
+        "es": "Juez bloquea la reforma de las apelaciones migratorias del Departamento de Justicia de Trump"
+      },
+      "summary": {
+        "en": "A federal judge in Washington blocked most of a rule that would have cut the deadline to appeal to the Board of Immigration Appeals from 30 days to 10 and allowed most appeals to be summarily dismissed. The 30-day deadline stays in place while the case continues.",
+        "es": "Un juez federal en Washington bloqueó la mayor parte de una norma que habría reducido de 30 a 10 días el plazo para apelar ante la Junta de Apelaciones de Inmigración y habría permitido desestimar sumariamente la mayoría de las apelaciones. El plazo de 30 días sigue vigente mientras continúa el caso."
+      }
+    },
+    {
+      "url": "https://www.nbcboston.com/news/national-international/false-testimony-fabricated-records-judges-call-out-ice-pattern-deception/4064780/",
+      "outlet": {
+        "en": "AP via NBC Boston",
+        "es": "AP vía NBC Boston"
+      },
+      "date_label": {
+        "en": "Dec 16, 2026",
+        "es": "16 dic. 2026"
+      },
+      "headline": {
+        "en": "False testimony, fabricated records: U.S. judges call out ICE for pattern of deception",
+        "es": "Testimonios falsos y registros inventados: jueces de EE. UU. señalan un patrón de engaño en ICE"
+      },
+      "summary": {
+        "en": "An AP review found more than 40 cases since early 2025 in which judges found ICE officers gave false information in testimony or records, many in habeas cases over detention without bond. DHS disagreed with many of the rulings and said staff who gave false information could be disciplined.",
+        "es": "Una revisión de AP encontró más de 40 casos desde principios de 2025 en los que jueces determinaron que agentes de ICE dieron información falsa en testimonios o registros, muchos en casos de hábeas corpus por detención sin fianza. El DHS no estuvo de acuerdo con muchos de los fallos y dijo que el personal que dé información falsa podría ser sancionado."
+      }
+    },
+    {
+      "url": "https://thedailyrecord.com/2026/12/15/us-border-patrol-agent-charged-with-murder-in-alex-pretti-killing/",
+      "outlet": {
+        "en": "Reuters via The Daily Record",
+        "es": "Reuters vía The Daily Record"
+      },
+      "date_label": {
+        "en": "Dec 15, 2026",
+        "es": "15 dic. 2026"
+      },
+      "headline": {
+        "en": "US Border Patrol agent charged with murder in Alex Pretti killing",
+        "es": "Acusan de asesinato a un agente de la Patrulla Fronteriza por la muerte de Alex Pretti"
+      },
+      "summary": {
+        "en": "Minnesota prosecutors charged Border Patrol agent Jesus Ochoa with murder in the January shooting of Alex Pretti, a U.S.-citizen ICU nurse, during protests against Operation Metro Surge. A judge issued a nationwide arrest warrant because his whereabouts are unknown.",
+        "es": "Fiscales de Minnesota acusaron de asesinato al agente de la Patrulla Fronteriza Jesús Ochoa por la muerte a tiros en enero de Alex Pretti, enfermero de cuidados intensivos y ciudadano estadounidense, durante protestas contra la Operación Metro Surge. Un juez emitió una orden de arresto a nivel nacional porque se desconoce su paradero."
       }
     }
   ],
   "also": [
     {
-      "url": "https://www.tpr.org/border-immigration/2026-11-30/deadline-approaches-for-texas-sheriffs-to-partner-with-ice-under-state-law",
+      "url": "https://www.click2houston.com/news/local/2026/12/21/ice-reportedly-planning-houston-enforcement-surge-as-arrests-of-people-with-no-criminal-history-more-than-double/",
       "text": {
-        "en": "Texas law SB 8 set a Dec. 1 deadline for sheriffs who run jails to sign 287(g) agreements with ICE; bills to repeal it are filed for the session that starts in January",
-        "es": "la ley SB 8 de Texas fijó el 1 de diciembre como fecha límite para que los alguaciles que administran cárceles firmen acuerdos 287(g) con ICE; se presentaron proyectos para derogarla en la sesión que comienza en enero"
+        "en": "ICE is reportedly planning a Houston enforcement surge; arrests of people with no criminal record in its Houston region rose 138% this year, and attorneys advise families to prepare emergency plans",
+        "es": "según informes, ICE planea un operativo intensificado en Houston; los arrestos de personas sin antecedentes penales en su región de Houston aumentaron 138% este año, y abogados recomiendan a las familias preparar planes de emergencia"
       },
       "link": {
-        "en": "Texas Public Radio, Nov 30",
-        "es": "Texas Public Radio, 30 nov."
+        "en": "KPRC 2 Houston, Dec 20",
+        "es": "KPRC 2 Houston, 20 dic."
+      }
+    },
+    {
+      "url": "https://edsource.org/2026/trump-administration-proposes-head-start-eligibility-based-on-immigration-status-finalizes-cuts-to-standards/772134",
+      "text": {
+        "en": "a proposed HHS rule would tie new Head Start enrollment to the child's and a parent's immigration status; public comments are open for 30 days from Dec. 11",
+        "es": "una norma propuesta por el HHS vincularía las nuevas inscripciones en Head Start al estatus migratorio del niño y de uno de sus padres; los comentarios del público están abiertos por 30 días a partir del 11 de diciembre"
+      },
+      "link": {
+        "en": "EdSource, Dec 10",
+        "es": "EdSource, 10 dic."
+      }
+    },
+    {
+      "url": "https://www.wtoc.com/2026/12/03/gov-kemp-multiple-sheriffs-sued-over-bill-mandating-cooperation-with-ice/",
+      "text": {
+        "en": "the UFW Foundation and three Georgia residents sued Gov. Kemp, the attorney general and seven sheriffs to block parts of Georgia's 2024 law requiring cooperation with ICE",
+        "es": "la UFW Foundation y tres residentes de Georgia demandaron al gobernador Kemp, al fiscal general y a siete alguaciles para bloquear partes de la ley de Georgia de 2024 que exige cooperar con ICE"
+      },
+      "link": {
+        "en": "Atlanta News First via WTOC, Dec 3",
+        "es": "Atlanta News First vía WTOC, 3 dic."
       }
     }
   ]
