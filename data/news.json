@@ -1,27 +1,27 @@
 {
-  "reviewed": "2026-12-21",
+  "reviewed": "2026-12-28",
   "window": {
-    "en": "Nov 21 – Dec 21, 2026",
-    "es": "21 nov. – 21 dic. de 2026"
+    "en": "Nov 28 – Dec 28, 2026",
+    "es": "28 nov. – 28 dic. de 2026"
   },
   "supporters": [
     {
-      "url": "https://yahoo.com/news/us/articles/homan-vows-ice-step-arrests-041550752.html",
+      "url": "https://newsweek.com/tom-homan-ice-expansion-turning-point-usa-12843701",
       "outlet": {
-        "en": "The Hill (via Yahoo News)",
-        "es": "The Hill (vía Yahoo News)"
+        "en": "Newsweek",
+        "es": "Newsweek"
       },
       "date_label": {
-        "en": "Dec 19, 2026",
-        "es": "19 dic. 2026"
+        "en": "Dec 20, 2026",
+        "es": "20 dic. 2026"
       },
       "headline": {
-        "en": "Homan vows ICE will step up arrests next year: 'You ain't seen s— yet'",
-        "es": "Homan promete que ICE aumentará los arrestos el próximo año: 'Todavía no han visto nada'"
+        "en": "Tom Homan declares new ICE expansion plans in TPUSA speech",
+        "es": "Tom Homan anuncia nuevos planes de expansión de ICE en un discurso ante TPUSA"
       },
       "summary": {
-        "en": "White House border czar Tom Homan told a Turning Point USA conference that ICE will increase arrests in the last two years of the term. DHS figures for fiscal 2026 show more than 491,000 ICE arrests and 483,000 deportations, the highest in the agency's history.",
-        "es": "El zar fronterizo de la Casa Blanca, Tom Homan, dijo en una conferencia de Turning Point USA que ICE aumentará los arrestos en los últimos dos años del mandato. Las cifras del DHS para el año fiscal 2026 muestran más de 491,000 arrestos de ICE y 483,000 deportaciones, las más altas en la historia de la agencia."
+        "en": "White House border czar Tom Homan told a Turning Point USA conference in Phoenix that the administration will increase deportations over the next two years, including large operations in sanctuary cities. DHS figures for fiscal 2026 show more than 491,000 ICE arrests and 483,000 deportations.",
+        "es": "El zar fronterizo de la Casa Blanca, Tom Homan, dijo en una conferencia de Turning Point USA en Phoenix que el gobierno aumentará las deportaciones en los próximos dos años, incluidos grandes operativos en ciudades santuario. Las cifras del DHS para el año fiscal 2026 muestran más de 491,000 arrestos de ICE y 483,000 deportaciones."
       }
     },
     {
@@ -96,17 +96,36 @@
         "es": "La Corte Suprema suspende temporalmente el fallo que restablecería el TPS para inmigrantes venezolanos"
       },
       "summary": {
-        "en": "Justice Elena Kagan paused a 9th Circuit ruling that the end of Venezuelan TPS was unlawful, so the termination stays in effect for now. The stay is not a ruling on the merits; the full Court is expected to decide after responses due Dec. 18.",
-        "es": "La jueza Elena Kagan suspendió un fallo del Noveno Circuito que declaraba ilegal el fin del TPS para venezolanos, por lo que la terminación sigue vigente por ahora. La suspensión no es una decisión sobre el fondo; se espera que la Corte en pleno decida después de las respuestas que vencían el 18 de diciembre."
+        "en": "Justice Elena Kagan paused a 9th Circuit ruling that the end of Venezuelan TPS was unlawful, so the termination stays in effect for now. The stay is not a ruling on the merits; responses were due Dec. 18, and the full Court is expected to rule after that.",
+        "es": "La jueza Elena Kagan suspendió un fallo del Noveno Circuito que declaraba ilegal el fin del TPS para venezolanos, por lo que la terminación sigue vigente por ahora. La suspensión no es una decisión sobre el fondo; las respuestas vencían el 18 de diciembre y se espera que la Corte en pleno decida después."
       }
     }
   ],
   "critics": [
     {
-      "url": "https://www.click2houston.com/news/politics/2026/12/18/federal-judge-bars-us-from-holding-immigrants-awaiting-deportation-at-guantanamo/",
+      "url": "https://abcnews.com/US/administration-restore-names-ice-detainees-disappeared-database-judge/story?id=139172571",
       "outlet": {
-        "en": "AP via KPRC (Click2Houston)",
-        "es": "AP vía KPRC (Click2Houston)"
+        "en": "ABC News",
+        "es": "ABC News"
+      },
+      "date_label": {
+        "en": "Dec 24, 2026",
+        "es": "24 dic. 2026"
+      },
+      "headline": {
+        "en": "Administration must restore names of ICE detainees that 'disappeared' from database, judge rules",
+        "es": "Jueza dictamina que el gobierno debe restablecer los nombres de detenidos de ICE que 'desaparecieron' de la base de datos"
+      },
+      "summary": {
+        "en": "Federal Judge Allison Burroughs ruled that the government must put back detainees with final removal orders whom ICE dropped from its Online Detainee Locator System starting in September. Plaintiffs say the change hid about 32% of people in ICE custody, likely more than 20,000, making it harder for families and lawyers to find them.",
+        "es": "La jueza federal Allison Burroughs dictaminó que el gobierno debe volver a incluir a los detenidos con órdenes finales de deportación que ICE retiró de su Sistema de Localización de Detenidos en Línea a partir de septiembre. Los demandantes dicen que el cambio ocultó a cerca del 32% de las personas bajo custodia de ICE, probablemente más de 20,000, lo que dificulta que familias y abogados las encuentren."
+      }
+    },
+    {
+      "url": "https://www.wsbtv.com/news/politics/federal-judge-bars/BHXOAPJQHY3KVAWBU2O3RM2GWQ/?outputType=amp",
+      "outlet": {
+        "en": "AP via WSB-TV",
+        "es": "AP vía WSB-TV"
       },
       "date_label": {
         "en": "Dec 18, 2026",
@@ -122,26 +141,7 @@
       }
     },
     {
-      "url": "https://chicago.suntimes.com/the-watchdogs/2026/12/18/ice-medical-detention-kentucky-chicago",
-      "outlet": {
-        "en": "Chicago Sun-Times",
-        "es": "Chicago Sun-Times"
-      },
-      "date_label": {
-        "en": "Dec 18, 2026",
-        "es": "18 dic. 2026"
-      },
-      "headline": {
-        "en": "ICE detainees are racking up medical bills at county jails — even though the feds cover their care",
-        "es": "Detenidos de ICE acumulan cuentas médicas en cárceles de condado, aunque el gobierno federal cubre su atención"
-      },
-      "summary": {
-        "en": "Kentucky county jails holding ICE detainees charge fees for sick calls and medicine, even though federal daily rates already pay for care; the ACLU of Kentucky sued over one jail's fees on Dec. 1. At least 38 people died in ICE custody in fiscal 2026, a record.",
-        "es": "Cárceles de condado en Kentucky que retienen a detenidos de ICE cobran por consultas médicas y medicinas, aunque las tarifas diarias federales ya pagan esa atención; la ACLU de Kentucky demandó por los cobros de una cárcel el 1 de diciembre. Al menos 38 personas murieron bajo custodia de ICE en el año fiscal 2026, un récord."
-      }
-    },
-    {
-      "url": "https://news.bloombergtax.com/white-collar-and-criminal-law/trump-dojs-overhaul-of-immigration-appeals-blocked-by-judge",
+      "url": "https://news.bloomberglaw.com/immigration/trump-dojs-overhaul-of-immigration-appeals-blocked-by-judge",
       "outlet": {
         "en": "Bloomberg Law",
         "es": "Bloomberg Law"
@@ -155,12 +155,12 @@
         "es": "Juez bloquea la reforma de las apelaciones migratorias del Departamento de Justicia de Trump"
       },
       "summary": {
-        "en": "A federal judge in Washington blocked most of a rule that would have cut the deadline to appeal to the Board of Immigration Appeals from 30 days to 10 and allowed most appeals to be summarily dismissed. The 30-day deadline stays in place while the case continues.",
-        "es": "Un juez federal en Washington bloqueó la mayor parte de una norma que habría reducido de 30 a 10 días el plazo para apelar ante la Junta de Apelaciones de Inmigración y habría permitido desestimar sumariamente la mayoría de las apelaciones. El plazo de 30 días sigue vigente mientras continúa el caso."
+        "en": "U.S. District Judge Randolph Moss blocked most of a rule that would have cut the deadline to appeal to the Board of Immigration Appeals from 30 days to 10 and allowed most appeals to be summarily dismissed. The 30-day deadline stays in place while the case continues.",
+        "es": "El juez federal Randolph Moss bloqueó la mayor parte de una norma que habría reducido de 30 a 10 días el plazo para apelar ante la Junta de Apelaciones de Inmigración y habría permitido desestimar sumariamente la mayoría de las apelaciones. El plazo de 30 días sigue vigente mientras continúa el caso."
       }
     },
     {
-      "url": "https://www.nbcboston.com/news/national-international/false-testimony-fabricated-records-judges-call-out-ice-pattern-deception/4064780/",
+      "url": "https://www.nbcboston.com/news/national-international/false-testimony-fabricated-records-judges-call-out-ice-pattern-deception/4064780/?amp=1",
       "outlet": {
         "en": "AP via NBC Boston",
         "es": "AP vía NBC Boston"
@@ -200,36 +200,36 @@
   ],
   "also": [
     {
-      "url": "https://www.click2houston.com/news/local/2026/12/21/ice-reportedly-planning-houston-enforcement-surge-as-arrests-of-people-with-no-criminal-history-more-than-double/",
+      "url": "https://newsweek.com/dhs-somali-refugees-deadline-to-self-deport-us-for-3000-12863886",
       "text": {
-        "en": "ICE is reportedly planning a Houston enforcement surge; arrests of people with no criminal record in its Houston region rose 138% this year, and attorneys advise families to prepare emergency plans",
-        "es": "según informes, ICE planea un operativo intensificado en Houston; los arrestos de personas sin antecedentes penales en su región de Houston aumentaron 138% este año, y abogados recomiendan a las familias preparar planes de emergencia"
+        "en": "DHS set a Feb. 15 deadline for Somali refugees without permanent status to leave with a $3,000 payment and free flight or face deportation; three groups sued in federal court in Boston",
+        "es": "el DHS fijó el 15 de febrero como plazo para que los refugiados somalíes sin residencia permanente salgan del país con un pago de $3,000 y un vuelo gratuito o enfrenten la deportación; tres organizaciones demandaron ante un tribunal federal en Boston"
       },
       "link": {
-        "en": "KPRC 2 Houston, Dec 20",
-        "es": "KPRC 2 Houston, 20 dic."
+        "en": "Newsweek, Dec 23",
+        "es": "Newsweek, 23 dic."
       }
     },
     {
-      "url": "https://edsource.org/2026/trump-administration-proposes-head-start-eligibility-based-on-immigration-status-finalizes-cuts-to-standards/772134",
+      "url": "https://hawaiitribune-herald.com/2026/12/18/nation-world-news/ice-plans-christmas-crackdown-in-texas-before-democrats-take-office",
       "text": {
-        "en": "a proposed HHS rule would tie new Head Start enrollment to the child's and a parent's immigration status; public comments are open for 30 days from Dec. 11",
-        "es": "una norma propuesta por el HHS vincularía las nuevas inscripciones en Head Start al estatus migratorio del niño y de uno de sus padres; los comentarios del público están abiertos por 30 días a partir del 11 de diciembre"
+        "en": "ICE plans to step up Texas operations around Christmas, focused on Houston and also Austin and San Antonio, according to two people familiar with the plans; DHS declined to discuss operations",
+        "es": "ICE planea intensificar sus operativos en Texas durante la temporada navideña, con enfoque en Houston y también en Austin y San Antonio, según dos personas al tanto de los planes; el DHS no quiso hablar de los operativos"
       },
       "link": {
-        "en": "EdSource, Dec 10",
-        "es": "EdSource, 10 dic."
+        "en": "Reuters via Hawaii Tribune-Herald, Dec 18",
+        "es": "Reuters vía Hawaii Tribune-Herald, 18 dic."
       }
     },
     {
-      "url": "https://www.wtoc.com/2026/12/03/gov-kemp-multiple-sheriffs-sued-over-bill-mandating-cooperation-with-ice/",
+      "url": "https://www.axios.com/2026/12/19/us-population-shrinks-wwii-immigration-states",
       "text": {
-        "en": "the UFW Foundation and three Georgia residents sued Gov. Kemp, the attorney general and seven sheriffs to block parts of Georgia's 2024 law requiring cooperation with ICE",
-        "es": "la UFW Foundation y tres residentes de Georgia demandaron al gobernador Kemp, al fiscal general y a siete alguaciles para bloquear partes de la ley de Georgia de 2024 que exige cooperar con ICE"
+        "en": "Census estimates show net international migration turned negative from July 2025 to July 2026 for the first time since 1954, and 17 states plus D.C. lost population",
+        "es": "estimaciones del Censo muestran que la migración internacional neta fue negativa de julio de 2025 a julio de 2026 por primera vez desde 1954, y que 17 estados y D.C. perdieron población"
       },
       "link": {
-        "en": "Atlanta News First via WTOC, Dec 3",
-        "es": "Atlanta News First vía WTOC, 3 dic."
+        "en": "Axios, Dec 19",
+        "es": "Axios, 19 dic."
       }
     }
   ]
